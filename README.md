@@ -1,16 +1,65 @@
-# React + Vite
+# 🛠 Admin Dashboard (React + Redux)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Admin Panel** built with React and Redux Toolkit.  
+The project demonstrates CRUD operations, protected routing, and scalable state management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- ➕ Add new users  
+- ✏️ Edit user data  
+- ❌ Delete users  
+- 🔐 Protected routes (authentication required)  
+- 🪟 Modal windows for create/delete actions  
+- 💾 Persistent admin session (LocalStorage with expiration)  
+- ⚡ Optimized state management with Redux Toolkit  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React (Hooks)**
+- **Redux Toolkit**
+- **JavaScript (ES6+)**
+- **MUI Joy UI**
+- **React Router**
+- **LocalStorage API**
+
+---
+
+## 🧠 Key Concepts Implemented
+
+- Global state management with **Redux Toolkit**
+- Slice-based architecture
+- Protected routing logic
+- CRUD operations for users
+- Modal state management
+- Persistent auth with TTL (24h)
+- Separation of concerns (UI / logic / state)
+
+---
+
+## 📌 Notes
+
+This is a learning project focused on:
+
+- building scalable architecture with Redux Toolkit
+- implementing authentication and protected routes
+- managing complex UI state (modals, forms)
+- structuring real-world admin panel logic
+
+---
+
+## 🚀 Future Improvements
+
+- 🔍 Search users by name (with debounce)
+- 📱 Responsive and adaptive design
+- 🎬 UI animations and transitions
+- 📊 Sorting and advanced filtering
+- 🌐 Backend integration (API / database)
+- 🧪 Unit and integration testing
+
+---
+
+
