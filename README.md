@@ -61,5 +61,9 @@ This is a learning project focused on:
 - 🧪 Unit and integration testing
 
 ---
+For LogIn in Dashboard type:
+name: 1
+password: 1
+email: 1
 
 
