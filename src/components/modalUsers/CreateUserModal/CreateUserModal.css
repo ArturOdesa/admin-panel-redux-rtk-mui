@@ -1,0 +1,52 @@
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.modal-content {
+  max-width: 450px;
+  width: 100%;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 16px;
+  background-color: rgb(249, 250, 251);
+  border-radius: 15px;
+}
+
+.modal .close {
+  color: rgb(100, 100, 100);
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.modal h1 {
+  text-align: center;
+}
+
+.inputs button {
+  width: 100%;
+  margin: 3px;
+  padding: 10px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid;
+  cursor: pointer;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.none {
+  display: none;
+}
